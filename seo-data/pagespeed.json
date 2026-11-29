@@ -1,17 +1,41 @@
 {
-  "generatedAt": "2026-11-28T18:57:27.062Z",
+  "generatedAt": "2026-11-29T19:14:07.424Z",
   "withApiKey": true,
   "pages": {
     "https://netbluepr.com/": {
       "mobile": {
-        "performance": 96,
+        "performance": 99,
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 2.7,
-        "cls": 0.004,
+        "lcpSeconds": 1.7,
+        "cls": 0.003,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
+        "fieldData": null
+      },
+      "desktop": {
+        "performance": 100,
+        "seo": 100,
+        "accessibility": 97,
+        "bestPractices": 100,
+        "lcpSeconds": 0.4,
+        "cls": 0,
+        "tbtMs": 0,
+        "fcpSeconds": 0.4,
+        "fieldData": null
+      }
+    },
+    "https://netbluepr.com/en/": {
+      "mobile": {
+        "performance": 97,
+        "seo": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "lcpSeconds": 2.6,
+        "cls": 0.01,
+        "tbtMs": 0,
+        "fcpSeconds": 1.5,
         "fieldData": null
       },
       "desktop": {
@@ -26,30 +50,6 @@
         "fieldData": null
       }
     },
-    "https://netbluepr.com/en/": {
-      "mobile": {
-        "performance": 100,
-        "seo": 100,
-        "accessibility": 100,
-        "bestPractices": 100,
-        "lcpSeconds": 1.5,
-        "cls": 0.01,
-        "tbtMs": 0,
-        "fcpSeconds": 1.5,
-        "fieldData": null
-      },
-      "desktop": {
-        "performance": 100,
-        "seo": 100,
-        "accessibility": 97,
-        "bestPractices": 100,
-        "lcpSeconds": 0.4,
-        "cls": 0.006,
-        "tbtMs": 0,
-        "fcpSeconds": 0.4,
-        "fieldData": null
-      }
-    },
     "https://netbluepr.com/assessment/": {
       "mobile": {
         "performance": 81,
@@ -57,20 +57,20 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 1.7,
-        "cls": 0.375,
+        "cls": 0.377,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
         "fieldData": null
       },
       "desktop": {
-        "performance": 98,
+        "performance": 99,
         "seo": 100,
         "accessibility": 96,
         "bestPractices": 100,
-        "lcpSeconds": 0.4,
-        "cls": 0.011,
-        "tbtMs": 134,
-        "fcpSeconds": 0.4,
+        "lcpSeconds": 0.5,
+        "cls": 0.07,
+        "tbtMs": 0,
+        "fcpSeconds": 0.5,
         "fieldData": null
       }
     },
@@ -92,7 +92,7 @@
         "accessibility": 95,
         "bestPractices": 100,
         "lcpSeconds": 0.7,
-        "cls": 0.023,
+        "cls": 0.024,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
