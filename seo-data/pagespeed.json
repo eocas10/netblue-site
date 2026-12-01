@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:14:07.424Z",
+  "generatedAt": "2026-12-01T00:04:58.866Z",
   "withApiKey": true,
   "pages": {
     "https://netbluepr.com/": {
@@ -9,7 +9,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 1.7,
-        "cls": 0.003,
+        "cls": 0.004,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
         "fieldData": null
@@ -20,7 +20,7 @@
         "accessibility": 97,
         "bestPractices": 100,
         "lcpSeconds": 0.4,
-        "cls": 0,
+        "cls": 0.007,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
@@ -28,14 +28,14 @@
     },
     "https://netbluepr.com/en/": {
       "mobile": {
-        "performance": 97,
+        "performance": 99,
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 2.6,
+        "lcpSeconds": 1.7,
         "cls": 0.01,
         "tbtMs": 0,
-        "fcpSeconds": 1.5,
+        "fcpSeconds": 1.7,
         "fieldData": null
       },
       "desktop": {
@@ -44,7 +44,7 @@
         "accessibility": 97,
         "bestPractices": 100,
         "lcpSeconds": 0.4,
-        "cls": 0.001,
+        "cls": 0.005,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
@@ -63,12 +63,12 @@
         "fieldData": null
       },
       "desktop": {
-        "performance": 99,
+        "performance": 100,
         "seo": 100,
         "accessibility": 96,
         "bestPractices": 100,
         "lcpSeconds": 0.5,
-        "cls": 0.07,
+        "cls": 0.007,
         "tbtMs": 0,
         "fcpSeconds": 0.5,
         "fieldData": null
@@ -81,7 +81,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 2.6,
-        "cls": 0.001,
+        "cls": 0.003,
         "tbtMs": 0,
         "fcpSeconds": 1.5,
         "fieldData": null
@@ -92,7 +92,7 @@
         "accessibility": 95,
         "bestPractices": 100,
         "lcpSeconds": 0.7,
-        "cls": 0.024,
+        "cls": 0.023,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
