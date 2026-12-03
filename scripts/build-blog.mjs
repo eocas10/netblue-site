@@ -38,14 +38,38 @@ function limpiar(html = '') {
 }
 
 async function obtenerDeSoro() {
-  const js = await (await fetch(SORO)).text();
-  const m = js.match(/var SORO_ARTICLES = (\[[\s\S]*?\]);\n/);
-  if (!m) throw new Error('No encontré la lista de artículos en la respuesta de Soro');
-  const lista = JSON.parse(m[1]);
+  const res = await fetch(SORO);
+  if (!res.ok) throw new Error(`Soro respondió ${res.status} al pedir el widget`);
+  const js = await res.text();
+  let lista;
+  // Formato nuevo (dic. 2026): artículos por páginas en SORO_FIRST_PAGE = {page,totalPages,articles}.
+  const nuevo = js.match(/var SORO_FIRST_PAGE = (\{[\s\S]*?\});\n/);
+  // Formato anterior: todos los artículos en SORO_ARTICLES = [...].
+  const viejo = js.match(/var SORO_ARTICLES = (\[[\s\S]*?\]);\n/);
+  if (nuevo) {
+    const primera = JSON.parse(nuevo[1]);
+    lista = [...primera.articles];
+    for (let p = 2; p <= (primera.totalPages || 1); p++) {
+      const r = await fetch(`${SORO}/articles?page=${p}`);
+      if (!r.ok) throw new Error(`Soro respondió ${r.status} para la página ${p}`);
+      const pag = await r.json();
+      if (!Array.isArray(pag.articles)) throw new Error(`La página ${p} de Soro no trae artículos`);
+      lista.push(...pag.articles);
+    }
+  } else if (viejo) {
+    lista = JSON.parse(viejo[1]);
+  } else {
+    throw new Error('No encontré la lista de artículos en la respuesta de Soro');
+  }
+  if (!lista.length) throw new Error('Soro devolvió 0 artículos; no toco nada');
+  // Quita duplicados por slug (por si una página se repite).
+  lista = lista.filter((a, i) => lista.findIndex((b) => b.slug === a.slug) === i);
   for (const a of lista) {
-    const r = await fetch(`${SORO}/article/${a.id}`);
+    let r = await fetch(`${SORO}/articles/${encodeURIComponent(a.slug)}`);
+    if (!r.ok && a.id) r = await fetch(`${SORO}/article/${a.id}`);
     if (!r.ok) throw new Error(`Soro respondió ${r.status} para ${a.slug}`);
     a.content = (await r.json()).content;
+    if (!a.content) throw new Error(`Soro no trajo el contenido de ${a.slug}`);
   }
   return lista;
 }
@@ -259,9 +283,14 @@ async function main() {
 
   // Borra páginas de artículos que ya no existen en Soro.
   const vigentes = new Set(lista.map((a) => a.slug));
-  for (const e of await readdir(blogDir, { withFileTypes: true })) {
-    if (e.isDirectory() && !vigentes.has(e.name)) await rm(path.join(blogDir, e.name), { recursive: true });
+  const aBorrar = (await readdir(blogDir, { withFileTypes: true }))
+    .filter((e) => e.isDirectory() && !vigentes.has(e.name)).map((e) => e.name);
+  // Freno: si de golpe "desaparecen" más de 3 artículos, seguramente Soro respondió incompleto.
+  if (aBorrar.length > 3 && !process.env.PERMITIR_BORRADO_MASIVO) {
+    throw new Error(`Se borrarían ${aBorrar.length} artículos (${aBorrar.join(', ')}). No toco nada. ` +
+      'Si es intencional, corre con PERMITIR_BORRADO_MASIVO=1');
   }
+  for (const n of aBorrar) await rm(path.join(blogDir, n), { recursive: true });
 
   for (const [i, a] of lista.entries()) {
     const otros = relacionados(lista, i);
