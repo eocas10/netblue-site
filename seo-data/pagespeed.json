@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:09:17.832Z",
+  "generatedAt": "2026-12-21T20:15:03.065Z",
   "withApiKey": true,
   "pages": {
     "https://netbluepr.com/": {
@@ -19,10 +19,10 @@
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 0.5,
-        "cls": 0.007,
+        "lcpSeconds": 0.4,
+        "cls": 0.001,
         "tbtMs": 0,
-        "fcpSeconds": 0.5,
+        "fcpSeconds": 0.4,
         "fieldData": null
       }
     },
@@ -33,7 +33,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 1.5,
-        "cls": 0.003,
+        "cls": 0.012,
         "tbtMs": 0,
         "fcpSeconds": 1.5,
         "fieldData": null
@@ -80,7 +80,7 @@
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 2.1,
+        "lcpSeconds": 2,
         "cls": 0.003,
         "tbtMs": 0,
         "fcpSeconds": 1.5,
@@ -91,8 +91,8 @@
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 0.6,
-        "cls": 0.001,
+        "lcpSeconds": 0.5,
+        "cls": 0,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
