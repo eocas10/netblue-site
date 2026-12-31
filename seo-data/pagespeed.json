@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:06:21.524Z",
+  "generatedAt": "2026-12-31T18:45:07.098Z",
   "withApiKey": true,
   "pages": {
     "https://netbluepr.com/": {
@@ -9,7 +9,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 1.7,
-        "cls": 0.004,
+        "cls": 0.001,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
         "fieldData": null
@@ -19,10 +19,10 @@
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 0.5,
+        "lcpSeconds": 0.4,
         "cls": 0.007,
         "tbtMs": 0,
-        "fcpSeconds": 0.5,
+        "fcpSeconds": 0.4,
         "fieldData": null
       }
     },
@@ -44,7 +44,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 0.4,
-        "cls": 0.003,
+        "cls": 0.004,
         "tbtMs": 0,
         "fcpSeconds": 0.4,
         "fieldData": null
@@ -57,20 +57,20 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 1.7,
-        "cls": 0.377,
+        "cls": 0.375,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
         "fieldData": null
       },
       "desktop": {
-        "performance": 100,
+        "performance": 99,
         "seo": 100,
         "accessibility": 100,
         "bestPractices": 100,
-        "lcpSeconds": 0.5,
-        "cls": 0.01,
+        "lcpSeconds": 0.4,
+        "cls": 0.069,
         "tbtMs": 0,
-        "fcpSeconds": 0.5,
+        "fcpSeconds": 0.4,
         "fieldData": null
       }
     },
@@ -81,7 +81,7 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 2.2,
-        "cls": 0.001,
+        "cls": 0.003,
         "tbtMs": 0,
         "fcpSeconds": 1.7,
         "fieldData": null
@@ -92,9 +92,9 @@
         "accessibility": 100,
         "bestPractices": 100,
         "lcpSeconds": 0.6,
-        "cls": 0.024,
+        "cls": 0.023,
         "tbtMs": 0,
-        "fcpSeconds": 0.5,
+        "fcpSeconds": 0.4,
         "fieldData": null
       }
     }
